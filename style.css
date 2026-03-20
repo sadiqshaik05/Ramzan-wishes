@@ -1,0 +1,292 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background: linear-gradient(135deg,#001a1a,#003333);
+}
+
+/* LOADER */
+#loader {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: black;
+    color: gold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    font-family: 'Great Vibes', cursive;
+    font-size: 40px;
+}
+
+/* VIDEO */
+#bgVideo {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+/* PARTICLES */
+#particles {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.dot {
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    background: gold;
+    border-radius: 50%;
+    animation: float linear infinite;
+}
+
+@keyframes float {
+    from { transform: translateY(100vh); }
+    to { transform: translateY(-10vh); }
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 70px;
+}
+.hero span { color: gold; }
+
+#countdown {
+    margin-top: 20px;
+    color: gold;
+}
+
+/* CARDS */
+.couple {
+    display: flex;
+    justify-content: center;
+    padding: 60px;
+}
+.card {
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 20px;
+}
+.card img {
+    width: 150px;
+    border-radius: 50%;
+}
+
+/* MOON ICON */
+.heart {
+    font-size: 40px;
+    margin: 20px;
+    animation: beat 1s infinite;
+}
+@keyframes beat {
+    50% { transform: scale(1.3); }
+}
+
+/* GLASS */
+.glass {
+    background: rgba(255,255,255,0.1);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid rgba(255,215,0,0.3);
+}
+
+/* TIMELINE */
+.timeline {
+    text-align: center;
+}
+.line {
+    display: flex;
+    justify-content: space-around;
+}
+
+/* MAP */
+.map iframe {
+    width: 100%;
+    height: 300px;
+    border: none;
+}
+
+/* FORM */
+.rsvp {
+    text-align: center;
+    padding: 50px;
+}
+form {
+    max-width: 400px;
+    margin: auto;
+}
+input, textarea {
+    width: 100%;
+    margin: 10px;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(45deg, gold, green);
+    color: black;
+    font-weight: bold;
+    border: none;
+}
+
+/* WHATSAPP */
+#whatsappBtn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: green;
+    color: white;
+    text-decoration: none;
+}
+/* MOON */
+.moon {
+    position: fixed;
+    top: 80px;
+    right: 80px;
+    width: 120px;
+    height: 120px;
+    background: radial-gradient(circle, #fff, gold);
+    border-radius: 50%;
+    box-shadow: 0 0 50px gold;
+    z-index: -1;
+}
+
+/* MOSQUE SILHOUETTE */
+.mosque {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 200px;
+    background: url('https://i.imgur.com/6Iej2c3.png') no-repeat bottom;
+    background-size: cover;
+    opacity: 0.3;
+    z-index: -1;
+}
+
+/* ARABIC TEXT */
+.arabic {
+    font-size: 28px;
+    color: gold;
+    margin-top: 10px;
+    letter-spacing: 2px;
+}
+
+/* DUA TEXT */
+.dua {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* GLOW EFFECT */
+.hero h1 {
+    text-shadow: 0 0 20px gold;
+}
+
+#musicBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: gold;
+    color: black;
+    border: none;
+    padding: 12px 15px;
+    
+    font-size: 18px;
+    cursor: pointer;
+    z-index: 999;
+}
+
+/* Contact Section */
+.contact-section {
+    text-align: center;
+    padding: 40px 20px;
+    background: #f8f9fc;
+    border-radius: 10px;
+    max-width:520px;   
+
+}
+.profile-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: contain;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    border: 4px solid #007bff;
+    
+}
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    max-width: 250px;
+    width:50%;
+    margin: auto;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    background: #fff;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 17px;
+    color: #007bff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+.contact-item i {
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+/* Hover animation */
+.contact-item:hover {
+    background: #007bff;
+    color: #fff;
+    transform: translateY(-4px);
+}
+
+/* Mobile adjustments */
+@media (max-width: 390px) {
+    .profile-img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .contact-item {
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    .contact-item i {
+        font-size: 18px;
+    }
+}
+
+#container2 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 40px 10px;
+}
